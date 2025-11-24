@@ -1,0 +1,1 @@
+export default function Footer(){ return (<footer className='py-12 text-center muted'>© LifeOS Ultimate — Crafted</footer>) }

@@ -1,0 +1,1 @@
+export default function BrainMap(){ return (<div className='card p-6'><h4 className='font-semibold'>BrainMap</h4><p className='muted'>Visualize priorities.</p></div>) }

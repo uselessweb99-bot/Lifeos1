@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #05050a;
+  --surface: #0e1014;
+  --muted: #9CA3AF;
+  --accent: #58A6FF;
+  --gold: #C7A24A;
+}
+
+html,body,#__next{height:100%}
+body{
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(88,166,255,0.03), transparent),
+              linear-gradient(180deg,#040406 0%,#0b0c0f 100%);
+  color: #EDEDED;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(2,6,23,0.55);
+}
+.muted{color:var(--muted)}
+.hover-float{transition:transform .36s cubic-bezier(.2,.8,.2,1),box-shadow .36s}
+.hover-float:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(2,6,23,0.8)}
+.section-reveal{opacity:0;transform:translateY(28px) rotateX(6deg);will-change:transform,opacity}
+@media (prefers-reduced-motion: reduce){ .section-reveal, .hover-float, *{ transition:none !important; animation:none !important } }

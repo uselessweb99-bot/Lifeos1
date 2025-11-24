@@ -1,0 +1,1 @@
+export default function GoalCompiler(){ return (<div className='card p-6'><h4 className='font-semibold'>Goal Compiler</h4><p className='muted'>Type goals to get started.</p></div>) }
